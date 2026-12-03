@@ -13,7 +13,7 @@
             <tbody>
                 @forelse ($categories as $category)
                     <tr class="border-t border-line">
-                        <td class="break-words p-4">{{ $category->name }}</td><td class="max-w-lg break-words p-4">{{ $category->description ?? '—' }}</td><td class="p-4">{{ $category->products_count }}</td>
+                        <td class="break-words p-4">{{ $category->name }}</td><td class="max-w-lg break-words p-4">{{ $category->description ?? '-' }}</td><td class="p-4">{{ $category->products_count }}</td>
                         <td class="whitespace-nowrap p-4">
                             @can('categories.update')<a href="{{ route('categories.edit', $category->id) }}" class="btn btn-secondary">Edit</a>@endcan
                             @can('categories.delete')

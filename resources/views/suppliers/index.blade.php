@@ -13,8 +13,8 @@
             <tbody>
                 @forelse ($suppliers as $supplier)
                     <tr class="border-t border-line">
-                        <td class="break-words p-4">{{ $supplier->name }}</td><td class="p-4">{{ $supplier->phone ?? '—' }}</td>
-                        <td class="max-w-lg break-words p-4">{{ $supplier->address ?? '—' }}</td><td class="p-4">{{ $supplier->products_count }}</td>
+                        <td class="break-words p-4">{{ $supplier->name }}</td><td class="p-4">{{ $supplier->phone ?? '-' }}</td>
+                        <td class="max-w-lg break-words p-4">{{ $supplier->address ?? '-' }}</td><td class="p-4">{{ $supplier->products_count }}</td>
                         <td class="whitespace-nowrap p-4">
                             @can('suppliers.update')<a href="{{ route('suppliers.edit', $supplier->id) }}" class="btn btn-secondary">Edit</a>@endcan
                             @can('suppliers.delete')

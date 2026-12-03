@@ -14,7 +14,7 @@
                 @forelse ($products as $product)
                     <tr class="border-t border-line">
                         <td class="p-4">{{ $product->sku }}</td><td class="p-4">{{ $product->name }}</td>
-                        <td class="p-4">{{ $product->category_name }}</td><td class="p-4">{{ $product->supplier_name ?? '—' }}</td>
+                        <td class="p-4">{{ $product->category_name }}</td><td class="p-4">{{ $product->supplier_name ?? '-' }}</td>
                         <td class="p-4">Rp {{ number_format($product->price, 2, ',', '.') }}</td>
                         <td class="p-4">{{ $product->stock }}</td><td class="p-4">{{ $product->minimum_stock }}</td>
                         <td class="p-4">{{ (int) $product->stock === 0 ? 'Habis' : ($product->stock <= $product->minimum_stock ? 'Menipis' : 'Aman') }}</td>
